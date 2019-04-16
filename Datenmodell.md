@@ -1,5 +1,3 @@
-# Datenmodell
-
 In diesem Dokument wird defniniert, wie Spieldaten gespeichert werden.
 
 Das Speicherformat für diese Daten ist `YAML`.
