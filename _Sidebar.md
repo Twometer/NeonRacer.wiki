@@ -10,6 +10,8 @@
 
 * [Projektauftrag](https://github.com/Twometer/NeonRacer/wiki/Projektauftrag)
 
+* [Magisches Dreieck](https://github.com/Twometer/NeonRacer/wiki/Magisches-Dreieck)
+
 * [SMARTe Ziele](https://github.com/Twometer/NeonRacer/issues)
 
 **Projektfortschritt**
