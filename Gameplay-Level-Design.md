@@ -1,5 +1,3 @@
-# Gameplay/Level Design
-
 ## Items
 
 - **Nitro**: durch das Item "Nitro" kann man für 7 Sekunden einen Boost von 30% aktivieren. Starten und Abbrechen kann man diesen durch Drücken der Leertaste
