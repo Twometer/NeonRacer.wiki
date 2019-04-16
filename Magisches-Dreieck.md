@@ -1,5 +1,3 @@
-# Magisches Dreieck
-
 ## Zeit
 
 Es gibt eine festgelegte Zeit bis zum 09.05.2019, in der das Projekt fertig sein muss, ohne mögliche Verlängerung.
