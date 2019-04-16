@@ -1,5 +1,3 @@
-# Entwicklungstagebuch
-
 ## 07.02.2019
 
 Heute beginnen wir mit den Planungen für unser Projekt. Zunächst schreiben wir für unser Brainstorming zwei Tafeln voll:
