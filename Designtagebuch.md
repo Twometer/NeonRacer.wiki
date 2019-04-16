@@ -1,11 +1,21 @@
-# Design Fortschritt
+# Übersicht
 
+* Autos
+   * [Raketen-Auto](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#raketen-auto)
+   * [Standard-Auto](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#standard-auto)
+* Logos
+   * [Icon](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#logo)
+* Items
+   * [Schild](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#schild)
+   * [Nitro](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#nitro)
+   * [Stern](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#stern)
+---
 ## Autos
 
 ### Raketen-Auto
 
 1. Papierskizze
-![Raketen-Auto Papierskizze](/assets/design/Raketen-Auto/1_Papierskizze.png "Papierskizze")
+![Raketen-Auto Papierskizze](assets/design/Raketen-Auto/1_Papierskizze.png "Papierskizze")
 2. Digitalisierung
 ![Raketen-Auto Digitaliserung](assets/design/Raketen-Auto/2_Digitalisierung.png "Digitaliserung")
 3. Erste Version
@@ -30,7 +40,9 @@
 6. Render-Test
 ![Standard-Auto Version 2](assets/design/Standard-Auto/6_Render-Test.png "Render-Test")
 
-## Logo
+## Logos
+
+### Icon
 
 1. Photoshop-Ebenen und Effekte (GIF)
 ![Logo Icon Photoshop-Ebenen](assets/design/Logo/Logo-Photoshop-Layer.gif "Photoshop Layer")
@@ -46,7 +58,7 @@
 
 ### Nitro
 
-![Items Nitro Version1](assets/design/Items/Nitro/1_Version-1.png "Version 1")
+![Items Nitro Version 1](assets/design/Items/Nitro/1_Version-1.png "Version 1")
 
 ### Stern
 
