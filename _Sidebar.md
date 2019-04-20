@@ -4,7 +4,7 @@
 
 * [Datenmodell](https://github.com/Twometer/NeonRacer/wiki/Datenmodell)
 
-* [Gameplay Level Design](https://github.com/Twometer/NeonRacer/wiki/Gameplay-Level-Design)
+* [Gameplay & Level Design](https://github.com/Twometer/NeonRacer/wiki/Gameplay---Level-Design)
 
 **[Projektplanung](https://github.com/Twometer/NeonRacer/issues/14)**
 
