@@ -1,4 +1,4 @@
-In diesem Dokument wird defniniert, wie Spieldaten gespeichert werden.
+In diesem Dokument wird definiert, wie Spieldaten gespeichert werden.
 
 Das Speicherformat für diese Daten ist `YAML`.
 
@@ -6,7 +6,7 @@ Das Speicherformat für diese Daten ist `YAML`.
 
 ### Pfade
 
-Alle Pfade, die in diesem Dokument definiert werden beziehen sich auf die Ressourcenstruktur innerhalb des JAR-Files. Pfade sehen dann bspw. so aus: `data/tracks.yml`.
+Alle Pfade, die in diesem Dokument definiert werden, beziehen sich auf die Ressourcenstruktur innerhalb des JAR-Files. Pfade sehen dann bspw. so aus: `data/tracks.yml`.
 
 ### Koordinatensytem
 
