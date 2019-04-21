@@ -1,0 +1,5 @@
+Eine Projektumfeldanalyse (PUMA) haben wir implizit schon vor der Definition unseres Projekts durchgeführt. Schon zu diesem Zeitpunkt sollte man sich über die Kriterien unbedingt Gedanken machen, um schwerwiegende Zielkonflikte zu vermeiden.
+
+Für ein in Erwägung gezogenes Jump'n'run Spiel hätte man Beispielsweise die Lehrer mit großem Einfluss gegen das Projekt und auch die Eltern mit geringerem Einfluss wären nicht begeistert. Lediglich die Schüler/innen mit geringem Einfluss wären begeistert davon.
+
+Ziel bei der Entwicklung von _NeonRacer_ war von vorneherein, alle Interessensgruppen damit zufrieden zu stellen. Von der einflussreichen Lehrerschaft erwarten wir eine positive bis neutrale Einstellung. Auch Eltern und Schlüler/innen werden dem Projekt positiv gegenüberstehen. Den Preis für diese Eigenschaften ist die Komplexität des Projekts, was einen erheblichen Freizeitaufwand von den Entwicklern erfordert. Außerdem wird es trotz guter Dokumentation schwieriger im Informatikunterricht einzusetzen sein, weil viele für Schüler unbekannte Technologien zum Einsatz kommen.

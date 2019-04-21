@@ -12,6 +12,8 @@
 
 * [Magisches Dreieck](https://github.com/Twometer/NeonRacer/wiki/Magisches-Dreieck)
 
+* [Projektumfeldanalyse](https://github.com/Twometer/NeonRacer/Projektumfeldanalyse)
+
 * [SMARTe Ziele](https://github.com/Twometer/NeonRacer/issues)
 
 **Projektfortschritt**
