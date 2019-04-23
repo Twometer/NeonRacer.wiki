@@ -75,6 +75,7 @@ Ein `Track` definiert eine Rennstrecke.
   max_reverse_speed: 0
   max_force_front: 0
   max_force_back: 0
+  max_lateral_force: 9
 - ...
 ```
 
