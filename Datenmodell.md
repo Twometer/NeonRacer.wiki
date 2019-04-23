@@ -71,12 +71,10 @@ Ein `Track` definiert eine Rennstrecke.
   color_texture: ""
   glow_texture: ""
   primary_ability: ""
-  acceleration: 0
-  brake_strength: 0
-  aerodynamics: 0
-  friction: 0
-  horsepower: 0
-  weight: 0
+  max_forward_speed: 0
+  max_reverse_speed: 0
+  max_force_front: 0
+  max_force_back: 0
 - ...
 ```
 
