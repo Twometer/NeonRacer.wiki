@@ -35,7 +35,8 @@ Ein `Material` ist eine Art von Untergrund auf einer Rennstrecke (z.B. Straße, 
 
 - `id`: Ein Identifier, der benutzt wird, um das `Material` später zu referenzieren.
 - `texture`: Eine tileable Hintergrundtextur, die zum Rendern des Materials benutzt wird.
-- `grip`:  Definiert, wie viel Halt der Reifen auf diesem Material hat.
+- `traction`:  Definiert, wie viel Halt der Reifen auf diesem Material hat.
+- `drag`: Wie viel Reibung es auf dem Boden gibt
 
 ## Track (`tracks.yml`)
 
