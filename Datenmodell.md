@@ -87,4 +87,8 @@ Ein `Track` definiert eine Rennstrecke.
 - `color_texture`: Eine Textur, mit der das Auto selbst gerendert wird.
 - `glow_texture`: Eine Textur, die nur die hellen ("glühenden") Bereiche des Autos enthält.
 - `primary_ability`: TODO
-- Alle weiteren Parameter werden von der Physik-Engine benötigt.
+- `max_forward_speed`: Maximale Vorwärts-Geschwindigkeit des Autos
+- `max_reverse_speed`: Maximale Rückwärts-Geschwindigkeit des Autos
+- `max_force_front`: Maximale Kraft, die an der Vorderachse ausgeübt werden darf
+- `max_force_back`: Maximale Kraft, die an der Hinterachse ausgeübt werden darf
+- `max_lateral_force`: Maximale seitliche Kraft (je höher, desto mehr Drift)
