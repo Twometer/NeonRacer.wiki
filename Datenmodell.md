@@ -23,10 +23,12 @@ Um Texturen in world-space zu rendern, wird das Umrechnungsverhältnis 150:1 ver
 ```yaml
 - id: "grass"
   texture: ""
-  grip: 0
+  traction: 0.1
+  drag: 30
 - id: "street"
   texture: ""
-  grip: 0
+  traction: 1
+  drag: 30
 ```
 
 Ein `Material` ist eine Art von Untergrund auf einer Rennstrecke (z.B. Straße, Schlamm, etc.). Alle Materialien, die in Streckendefinitionen verwendet werden können, werden hier definiert.
