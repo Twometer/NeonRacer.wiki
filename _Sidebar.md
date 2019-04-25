@@ -16,6 +16,8 @@
 
 * [SMARTe Ziele](https://github.com/Twometer/NeonRacer/issues)
 
+* [Projektstrukturplan](https://github.com/Twometer/NeonRacer/wiki/Projektstrukturplan)
+
 **Projektfortschritt**
 
 * [Entwicklungstagebuch](https://github.com/Twometer/NeonRacer/wiki/Entwicklungstagebuch)
