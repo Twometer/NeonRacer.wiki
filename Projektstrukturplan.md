@@ -1,6 +1,6 @@
 <table>
   <tr style="text-align: center;">
-    <th colspan="6">NeonRacer</th>
+    <th colspan="7">NeonRacer</th>
   </tr>
   <tr style="text-align: center;">
     <td colspan="2">Planung</td>
@@ -34,9 +34,35 @@
         <li>Netzwerk&shy;protokoll</li>
       </ul>
     </td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>
+      <ul>
+        <li>Stil festlegen</li>
+        <li>Benutzer&shy;oberfläche</li>
+        <li>Texturen</li>
+        <li>Logo</li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>Datenmodell</li>
+        <li>Rendering-Pipeline</li>
+        <li>Physik-Engine</li>
+        <li>UI-Framework</li>
+        <li>Track-Designer</li>
+        <li>Oberfläche</li>
+        <li>Client</li>
+        <li>Server</li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>Balancing</li>
+        <li>Lenkverhalten</li>
+        <li>Beschleu&shy;nigungs&shy;kurve</li>
+        <li>Sounds</li>
+        <li>In-Game Anleitungen</li>
+      </ul>
+    </td>
     <td>
       <ul>
         <li>Projektplanung (siehe Moodle)</li>
