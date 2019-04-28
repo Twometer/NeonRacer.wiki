@@ -1,14 +1,14 @@
 # Übersicht
 
 * Autos
-   * [Raketen-Auto](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#raketen-auto)
-   * [Standard-Auto](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#standard-auto)
+   * Raketen-Auto
+   * Standard-Auto
 * Logos
-   * [Icon](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#logo)
+   * Icon
 * Items
-   * [Schild](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#schild)
-   * [Nitro](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#nitro)
-   * [Stern](https://github.com/Twometer/NeonRacer/wiki/Design-Tagebuch#stern)
+   * Schild
+   * Nitro
+   * Stern
 ---
 ## Autos
 
