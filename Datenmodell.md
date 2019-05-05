@@ -46,6 +46,7 @@ name: ""
 desc: ""
 thumbnail: ""
 base_material: ""
+samples: 100
 path:
   - {x: 0, y: 0, w: 20, mat: "street"}
   - {x: 0, y: 100, w: 20, mat: "street"}
@@ -59,6 +60,7 @@ Ein `Track` definiert eine Rennstrecke.
 - `id`: Ein Identifier, der benutzt wird, um die Strecke später zu referenzieren.
 - `name`, `desc`  and `thumbnail`: Wird dem Benutzer in der Streckenauswahl-UI angezeigt
 - `base_material`: Das Material, das außerhalb der Rennstrecke benutzt werden soll.
+- `samples`: Wie viele Samples der Renderer verwenden soll, um `path` in eine Rennstrecke umzusetzen. Mehr Samples heißt eine höhere Qualität (weniger Kanten) in der Strecke, aber auch mehr Leistung, die benötigt wird.
 - `path`: Eine Liste von Nodes, die die Rennstrecke definiert. Dieser Pfad wird spline-interpoliert.
   - Eine Node der Rennstrecke hat eine Position (`x` und `y`), eine Breite (`w`) und ein Material (`mat`). `w` und `mat` werden zwischen zwei Nodes linear interpoliert.
   - Die Start- bzw. Ziellinie befindet sich bei der ersten definierten Node. Die Autos starten hinter der Startlinie in Richtung der definierten Strecke.
