@@ -14,6 +14,8 @@
 * Allgemeine Assets
   * Hintergrund
   * `NeonRacer` Schriftzug
+  * Map-Texturen
+    * Asphalt
 
 ---
 
@@ -104,6 +106,7 @@
 4. Textur-Layer
 
 ![Items Rakete Texture](assets/design/Items/Rakete/4_Textur.png "Textur-Layer")
+
 5. Glow-Layer
 
 ![Items Rakete Glow](assets/design/Items/Rakete/5_Glow.png "Glow-Layer")
@@ -125,3 +128,9 @@
 
 ![NeonRacer Schriftzug](assets/design/Assets/nr-bg.png "NeonRacer Schriftzug")
 ![NeonRacer Schriftzug](assets/design/Assets/nr-transparent.png "NeonRacer Schriftzug")
+
+### Map-Texturen
+
+* Asphalt (`street.png` tileable-Textur)
+
+![Asphalt-Textur](assets/design/Map/street.png "Asphalt-Textur")
