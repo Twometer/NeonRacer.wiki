@@ -9,7 +9,7 @@
 
 - **Kart** (2m x 1,4m): Das Kart Auto ist sehr wendig (man kann besser driften), hat dafür aber nur 98% der Geschwindigkeit eines durchschnittlichen Autos. Dadurch dass das Auto sehr klein ist, kann es allerdings auch einfacher durch Lücken fahren. Die Beschleunigung liegt bei 102% der Beschleunigung eines durchschnittlichen Autos
 - **Raketen-Auto** (8m x 2,5m): Das Raketen-Auto ist eines der schnellsten Autos. Es fährt durchgehend 102% der Geschwindigkeit eines durchschnittlichen Autos, ist dafür aber nicht sehr wendig. Des Weiteren ist das Raketenauto sehr groß und es ist dadurch schwieriger, in Kurven zu fahren. Die Beschleunigung liegt bei 100% der Beschleunigung eines durchschnittlichen Autos
-- **Das Standard-Auto** (5m x 2m): Das Standard-Auto, ist genauso standart, wie es der Name schon sagt: Es fährt durchgehend 100% der Geschwindigkeit eines durchschnittlichen Autos, es ist durchschnittlich wendig und es hat keine weiteren Vorteile. Die Beschleunigung liegt bei 100% der Beschleunigung eines durchschnittlichen Autos
+- **Sportwagen** (4,6m x 2m): Der Sportwagen fährt durchgehend 100% der Geschwindigkeit eines durchschnittlichen Autos, er ist durchschnittlich wendig und hat keine weiteren Vorteile. Die Beschleunigung liegt bei 100% der Beschleunigung eines durchschnittlichen Autos
 
 ## Straße
 
