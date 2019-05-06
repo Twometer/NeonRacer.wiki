@@ -1,16 +1,40 @@
 # Übersicht
 
 * Autos
-   * Raketen-Auto
-   * Standard-Auto
+  * Sportwagen
+  * Raketen-Auto
+  * Kart
 * Logos
-   * Icon
+  * Icon
 * Items
-   * Schild
-   * Nitro
-   * Stern
+  * Schild
+  * Nitro
+  * Stern
+  * zielsuchende Rakete
+* Allgemeine Assets
+  * Hintergrund
+  * `NeonRacer` Schriftzug
+
 ---
+
 ## Autos
+
+### Sportwagen
+
+1. Papierskizze
+![Sportwagen Papierskizze](assets/design/Sportwagen/1_Papierskizze.png "Papierskizze")
+2. Digitalisierung
+![Sportwagen Digitaliserung](assets/design/Sportwagen/2_Digitalisierung.png "Digitaliserung")
+3. Photoshop Ebenen (GIF)
+![Sportwagen Photoshop Ebenen](assets/design/Sportwagen/3_Photoshop-Layer.gif "Photoshop Ebenen")
+4. Unterschiedliche Farbdesigns
+
+![Sportwagen Farbdesigns](assets/design/Sportwagen/4_Farbdesigns.png "Farbdesigns")
+
+5. Render-Test
+
+![Sportwagen Render-Test ](assets/design/Sportwagen/5_Render-Test.png "Render-Test")
+![Sportwagen Render-Test ](assets/design/Sportwagen/6_Render-Test.png "Render-Test")
 
 ### Raketen-Auto
 
@@ -25,20 +49,24 @@
 5. Unterschiedliche Farben im Render-Test
 ![Raketen-Auto Farb-Render-Test](assets/design/Raketen-Auto/5_Farben-Test-Render.png "Farb-Render-Test")
 
-### Standard-Auto
+### Kart
 
 1. Papierskizze
-![Standard-Auto Papierskizze](assets/design/Standard-Auto/1_Papierskizze.png "Papierskizze")
+![Kart Papierskizze](assets/design/Kart/1_Papierskizze.png "Papierskizze")
 2. Digitalisierung
-![Standard-Auto Digitaliserung](assets/design/Standard-Auto/2_Digitalisierung.png "Digitaliserung")
+![Kart Digitaliserung](assets/design/Kart/2_Digitalisierung.png "Digitaliserung")
 3. Erste Version
-![Standard-Auto Version 1](assets/design/Standard-Auto/3_Version-1.png "Version 1")
-4. Zweite Version (GIF)
-![Standard-Auto Version 2](assets/design/Standard-Auto/4_Photoshop-Layer.gif "Version 2")
-5. Unterschiedliche Farben
-![Standard-Auto Version 2](assets/design/Standard-Auto/5_Unterschiedliche-Farben.png "Unterschiedliche Farben")
+
+![Kart Version 1](assets/design/Kart/3_Version-1.png "Version 1")
+
+4. Zweite Version
+
+![Kart Version 2](assets/design/Kart/4_Version-2.png "Version 2")
+
+5. Unterschiedliche Farbdesigns
+![Kart Render-Test](assets/design/Kart/5_Farbdesigns.png "Farbdesigns")
 6. Render-Test
-![Standard-Auto Version 2](assets/design/Standard-Auto/6_Render-Test.png "Render-Test")
+![Kart Render-Test](assets/design/Kart/6_Render-Test.png "Render-Test")
 
 ## Logos
 
@@ -64,3 +92,36 @@
 
 1. Neon Effekt (GIF)
 ![Items Stern Neon Effekt](assets/design/Items/Stern/1_Photoshop-Ebenen.gif "Neon Effekt")
+
+### zielsuchende Rakete
+
+1. Entwurf
+![Items Rakete Entwurf](assets/design/Items/Rakete/1_Entwurf.png "Entwurf")
+2. Erste Version
+![Items Rakete Version 1](assets/design/Items/Rakete/2_Version-1.png "Version 1")
+3. Zweite Version
+![Items Rakete Version 2](assets/design/Items/Rakete/3_Version-2.png "Version 2")
+4. Textur-Layer
+
+![Items Rakete Texture](assets/design/Items/Rakete/4_Textur.png "Textur-Layer")
+5. Glow-Layer
+
+![Items Rakete Glow](assets/design/Items/Rakete/5_Glow.png "Glow-Layer")
+
+## Assets
+
+### Hintergrund
+
+1. [Source-Bild](https://www.pexels.com/photo/4k-wallpaper-architecture-background-black-1308624/)
+![Hintergrund Source-Bild](assets/design/Assets/1_Background-source.png "Ursprungsbild")
+
+2. Edit (Hauptmenü Hintergrund)
+![Hintergrund Edit](assets/design/Assets/2_Background-edit.png "Hauptmenü Hintergrund")
+
+3. Edit inkl. Schriftzug
+![Hintergrund mit Schriftzug](assets/design/Assets/3_Background-edit-nr.png "Hintergrund und Schriftzug")
+
+### `NeonRacer` Schriftzug
+
+![NeonRacer Schriftzug](assets/design/Assets/nr-bg.png "NeonRacer Schriftzug")
+![NeonRacer Schriftzug](assets/design/Assets/nr-transparent.png "NeonRacer Schriftzug")
