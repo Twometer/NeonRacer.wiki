@@ -12,6 +12,11 @@
   * Stern
   * zielsuchende Rakete
 * Allgemeine Assets
+  * UI-Mockups (Benutzeroberfläche)
+    * Serververbindung
+    * Hauptmenü
+    * Auswahlmenü
+    * Ingame
   * Hintergrund
   * `NeonRacer` Schriftzug
   * Map-Texturen
@@ -112,6 +117,17 @@
 ![Items Rakete Glow](assets/design/Items/Rakete/5_Glow.png "Glow-Layer")
 
 ## Assets
+
+### UI-Mockups (Benutzeroberfläche)
+
+* Serververbindung
+![Serververbindung UI](assets/design/UI/server-connection.png "Serververbindung UI")
+* Hauptmenü
+![Hauptmenü UI](assets/design/UI/main-menu.png "Hauptmenü UI")
+* Auswahlmenü
+![Auswahlmenü UI](assets/design/UI/voting-menu.png "Auswahlmenü UI")
+* Ingame (Entwurf)
+![Ingame UI Entwurf](assets/design/UI/ingame-alpha.png "Ingame UI")
 
 ### Hintergrund
 
