@@ -147,6 +147,9 @@
 
 ### Map-Texturen
 
-* Asphalt (`street.png` tileable-Textur)
+1. Asphalt (`street.png` tileable-Textur)
+2. Beton (`concrete.png` tileable-Textur)
+3. Erde (`dirt.png` tileable-Textur)
+4. Gras (`grass.png` tileable-Textur)
 
-![Asphalt-Textur](assets/design/Map/street.png "Asphalt-Textur")
+![Map-Texturen](assets/design/Map/materials.png "Map-Texturen Übersicht")
