@@ -82,3 +82,14 @@
     </td>
   </tr>
 </table>
+
+## Aufwandsabschätzung ##
+
+Den größen Zeitaufwand sehen wir im Kapitel der Programmierung. Eine gute Planung kann zwar viel Ärger ersparen, kostet aber ebenfalls sehr viel Zeit und ist bei unserem Projekt an vielen Stellen nicht möglich, weil zum Zeitpunkt der Konzeption noch nicht alle Informationen vorliegen.  
+Insbesondere Unsicherheiten bei der Gestaltung der Strecke und der Autophysik haben frühzeitige Festlegungen auf bestimmte Items oder Spielabläufe verhindert.
+
+Designaufgaben lassen sich ähnlich wie die Programmierung im Vorfeld nur sehr schwer genau planen. Wir rechnen mit deutlich weniger Arbeitsaufwand, aber einem erhöhten Maß an Flexibilität wenn für die weitere Entwicklung noch spontan ein Design oder eine Textur erstellt werden muss.
+
+Das Kapitel der Optimierung hält nahezu unbegrenzte viele Möglichkeiten bereit, von denen die meisten aber nicht unbedingt nötig sind. Zusätzliche Features wie Sounds werden daher nur implementiert, wenn dafür am Ende genügend Zeit vorhanden ist.
+
+Die nötige Zeit zum Abschluss des Projekts lässt sich relativ gut planen. Wenn die Dokumentation stehts auf dem aktuellen Stand ist, reichen ein paar Stunden, um diese zu vervollständigen. Auch eine Präsentation ist schnell erstellt, wenn man sich derart intensiv mit einem Thema beschäftigt.
