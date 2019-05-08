@@ -129,8 +129,9 @@
 ![Hauptmenü UI](assets/design/UI/main-menu.png "Hauptmenü UI")
 * Auswahlmenü
 ![Auswahlmenü UI](assets/design/UI/voting-menu.png "Auswahlmenü UI")
-* Ingame (Entwurf)
-![Ingame UI Entwurf](assets/design/UI/ingame-alpha.png "Ingame UI")
+* Ingame (Entwürfe)
+![Ingame UI Entwurf 1](assets/design/UI/ingame-alpha.png "Ingame UI v1")
+![Ingame UI Entwurf 2](assets/design/UI/ingame-beta.png "Ingame UI v2")
 
 ### Hintergrund
 
@@ -156,3 +157,28 @@
 4. Gras (`grass.png` tileable-Textur)
 
 ![Map-Texturen](assets/design/Map/materials.png "Map-Texturen Übersicht")
+
+### Map-Entities
+
+* Gebäude (GIF)
+![Fabrik Modelle](assets/design/Map/Entities/factory-models.gif "Fabrik Modelle")
+![Gebäude Übersicht](assets/design/Map/Entities/houses.png "Gebäude Übersicht")
+
+* Container (GIF)
+![Container Aufbau](assets/design/Map/Entities/container-layers.gif "Container Aufbau")
+![Container Übersicht](assets/design/Map/Entities/containers.png "Container Übersicht")
+
+* Neon-Blöcke
+
+![Neon-Blöcke Übersicht](assets/design/Map/Entities/neonblocks.png "Neon-Blöcke Übersicht")
+
+* Leitplanken
+
+![Leitplanken](assets/design/Map/Entities/railing.png "Leitplanken/Straßenbegrenzung")
+
+* Straßenbeleuchtung
+
+![Straßenbeleuchtung](assets/design/Map/Entities/streetlight.png "Straßenbeleuchtung")
+
+* Alle Texturen nebeneinander
+![Alle Texturen](assets/design/Map/Entities/all-assets.png "Alle Texturen")
