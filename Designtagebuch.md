@@ -1,3 +1,7 @@
+## Einleitung
+
+Hier findet man einen der Teil der im Spiel verwendeten Assets und deren Entstehungsprozess. Alle Texturen sind in Photoshop CC entstanden.
+
 # Übersicht
 
 * Autos
@@ -6,11 +10,13 @@
   * Kart
 * Logos
   * Icon
+  * `NeonRacer` Schriftzug
 * Items
   * Schild
   * Nitro
   * Stern
-  * zielsuchende Rakete
+  * Zielsuchende Rakete
+  * Übersicht
 * Allgemeine Assets
   * UI-Mockups (Benutzeroberfläche)
     * Serververbindung
@@ -18,7 +24,6 @@
     * Auswahlmenü
     * Ingame
   * Hintergrund
-  * `NeonRacer` Schriftzug
   * Map-Texturen
     * Asphalt
     * Beton
@@ -88,8 +93,16 @@
 
 ### Icon
 
-1. Photoshop-Ebenen und Effekte (GIF)
+* Photoshop-Ebenen und Effekte (GIF)
 ![Logo Icon Photoshop-Ebenen](assets/design/Logo/Logo-Photoshop-Layer.gif "Photoshop Layer")
+* Finale Version (800x800 & 64x64)
+![Logo Icon 800x800](assets/design/Logo/Logo@800x800.png "Icon 800x800")
+![Logo Icon 64x64](assets/design/Logo/Logo@64x64.png "Icon 64x64")
+
+### `NeonRacer` Schriftzug
+
+![NeonRacer Schriftzug](assets/design/Assets/nr-bg.png "NeonRacer Schriftzug")
+![NeonRacer Schriftzug](assets/design/Assets/nr-transparent.png "NeonRacer Schriftzug")
 
 ## Items
 
@@ -125,6 +138,10 @@
 
 ![Items Rakete Glow](assets/design/Items/Rakete/5_Glow.png "Glow-Layer")
 
+### Item-Übersicht
+
+![Item-Übersicht](assets/design/Items/overview.png "Item-Übersicht")
+
 ## Assets
 
 ### UI-Mockups (Benutzeroberfläche)
@@ -149,11 +166,6 @@
 
 3. Edit inkl. Schriftzug
 ![Hintergrund mit Schriftzug](assets/design/Assets/3_Background-edit-nr.png "Hintergrund und Schriftzug")
-
-### `NeonRacer` Schriftzug
-
-![NeonRacer Schriftzug](assets/design/Assets/nr-bg.png "NeonRacer Schriftzug")
-![NeonRacer Schriftzug](assets/design/Assets/nr-transparent.png "NeonRacer Schriftzug")
 
 ### Map-Texturen
 
