@@ -24,6 +24,12 @@
     * Beton
     * Erde
     * Gras
+  * Map-Entities
+    * Gebäude
+    * Container
+    * Neon-Blöcke
+    * Leitplanken
+    * Straßenbeleuchtung
 
 ---
 
