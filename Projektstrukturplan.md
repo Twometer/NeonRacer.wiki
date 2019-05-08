@@ -93,3 +93,9 @@ Designaufgaben lassen sich ähnlich wie die Programmierung im Vorfeld nur sehr s
 Das Kapitel der Optimierung hält nahezu unbegrenzte viele Möglichkeiten bereit, von denen die meisten aber nicht unbedingt nötig sind. Zusätzliche Features wie Sounds werden daher nur implementiert, wenn dafür am Ende genügend Zeit vorhanden ist.
 
 Die nötige Zeit zum Abschluss des Projekts lässt sich relativ gut planen. Wenn die Dokumentation stehts auf dem aktuellen Stand ist, reichen ein paar Stunden, um diese zu vervollständigen. Auch eine Präsentation ist schnell erstellt, wenn man sich derart intensiv mit einem Thema beschäftigt.
+
+## Risikoabschätzung ##
+
+Da das Projekt kaum von externen Faktoren abhängt, kann man die Risiken in personelle und technische Risiken einteilen:  
+Bei einem sehr großen Arbeitsumfang, wie bei _Neon Racer_ ist das größte Risiko, dass Teammitglieder aus verschiedenen Gründen nicht produktiv mitarbeiten können oder wollen. Durch vielfältige Erfahrungen einiger Teammitglieder können zwar viele Arbeitsbereiche übernommen werden. Der Arbeitsumfang wird dadurch aber schnell zu groß.  
+Es gibt aber auch technische Risiken. Selbst relativ erfahrene Programmierer machen Fehler oder entscheiden sich für falsche Technologien. Oft bemerkt man solche Probleme aber erst, wenn schon fast die gesamte Arbeit getan ist und ein anderer Weg vor allem zeitlich nicht mehr möglich ist. Mit etwas Zeitpuffer und frühzeitigen Tests lässt sich dieses Risiko allerdings sehr gut verringern.
